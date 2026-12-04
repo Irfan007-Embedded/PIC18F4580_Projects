@@ -1,0 +1,32 @@
+#include(p18f4580.h>
+
+void delay(int a);
+
+void main()
+{
+
+// GPU configuration
+
+   TRISC = 0X00;    //Port act as digital output
+while(1)  //  Always true
+{
+  PORTC = 0x03;
+  delay (100);   
+  PORTC = 0x0c;  
+  delay (100);
+    PORTC = 0x30;  
+   delay (100);
+    PORTC = 0xc0;  
+   delay (100);
+
+
+
+}
+
+}
+void delay (int a)
+{
+int i,j;
+for(i=0;i<=a; i++)
+for(j=0; j<=a; j++);
+}

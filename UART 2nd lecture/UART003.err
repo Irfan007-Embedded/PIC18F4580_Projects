@@ -1,0 +1,7 @@
+Error[1105] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 37 : symbol 'Led' has not been defined
+Error[1101] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 37 : lvalue required
+Error[1105] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 43 : symbol 'Led' has not been defined
+Error[1101] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 43 : lvalue required
+Error[1105] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 46 : symbol 'PIRbits' has not been defined
+Error[1151] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 46 : struct or union object designator expected
+Error[1101] E:\Emedded system Technoscript All\PIC\PIC PROGRAM\UART 2nd lecture\UART003.c 46 : lvalue required
