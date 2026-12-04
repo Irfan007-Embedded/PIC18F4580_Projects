@@ -1,0 +1,15 @@
+﻿*.hex
+*.cof
+*.cod
+*.o
+*.obj
+*.err
+*.lst
+*.map
+*.sym
+*.bkx
+*.mcs
+*.mcw
+*.mcp
+*.i
+*.tagsrc
